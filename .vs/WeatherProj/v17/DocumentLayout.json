@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u5404\u7A0B\u5F0F\u539F\u7248\\WeatherProj\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{458F4AAD-964C-4D3A-8D60-8E496B7D3886}|WeatherProj\\WeatherProj.csproj|d:\\\u5404\u7A0B\u5F0F\u539F\u7248\\weatherproj\\weatherproj\\countycatalog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458F4AAD-964C-4D3A-8D60-8E496B7D3886}|WeatherProj\\WeatherProj.csproj|solutionrelative:weatherproj\\countycatalog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458F4AAD-964C-4D3A-8D60-8E496B7D3886}|WeatherProj\\WeatherProj.csproj|d:\\\u5404\u7A0B\u5F0F\u539F\u7248\\weatherproj\\weatherproj\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458F4AAD-964C-4D3A-8D60-8E496B7D3886}|WeatherProj\\WeatherProj.csproj|solutionrelative:weatherproj\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{458F4AAD-964C-4D3A-8D60-8E496B7D3886}|WeatherProj\\WeatherProj.csproj|d:\\\u5404\u7A0B\u5F0F\u539F\u7248\\weatherproj\\weatherproj\\cwaclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{458F4AAD-964C-4D3A-8D60-8E496B7D3886}|WeatherProj\\WeatherProj.csproj|solutionrelative:weatherproj\\cwaclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CountyCatalog.cs",
+              "DocumentMoniker": "D:\\\u5404\u7A0B\u5F0F\u539F\u7248\\WeatherProj\\WeatherProj\\CountyCatalog.cs",
+              "RelativeDocumentMoniker": "WeatherProj\\CountyCatalog.cs",
+              "ToolTip": "D:\\\u5404\u7A0B\u5F0F\u539F\u7248\\WeatherProj\\WeatherProj\\CountyCatalog.cs",
+              "RelativeToolTip": "WeatherProj\\CountyCatalog.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAIA8wBcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T09:00:47.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CwaClient.cs",
+              "DocumentMoniker": "D:\\\u5404\u7A0B\u5F0F\u539F\u7248\\WeatherProj\\WeatherProj\\CwaClient.cs",
+              "RelativeDocumentMoniker": "WeatherProj\\CwaClient.cs",
+              "ToolTip": "D:\\\u5404\u7A0B\u5F0F\u539F\u7248\\WeatherProj\\WeatherProj\\CwaClient.cs",
+              "RelativeToolTip": "WeatherProj\\CwaClient.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAA2wB8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T08:54:35.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\\u5404\u7A0B\u5F0F\u539F\u7248\\WeatherProj\\WeatherProj\\MainForm.cs",
+              "RelativeDocumentMoniker": "WeatherProj\\MainForm.cs",
+              "ToolTip": "D:\\\u5404\u7A0B\u5F0F\u539F\u7248\\WeatherProj\\WeatherProj\\MainForm.cs",
+              "RelativeToolTip": "WeatherProj\\MainForm.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAnwFoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T08:51:42.199Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

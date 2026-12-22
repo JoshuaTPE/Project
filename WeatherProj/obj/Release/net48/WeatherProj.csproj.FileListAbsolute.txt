@@ -1,0 +1,10 @@
+D:\各程式原版\WeatherProj\WeatherProj\bin\Release\net48\WeatherProj.exe.config
+D:\各程式原版\WeatherProj\WeatherProj\bin\Release\net48\WeatherProj.exe
+D:\各程式原版\WeatherProj\WeatherProj\bin\Release\net48\WeatherProj.pdb
+D:\各程式原版\WeatherProj\WeatherProj\obj\Release\net48\WeatherProj.csproj.AssemblyReference.cache
+D:\各程式原版\WeatherProj\WeatherProj\obj\Release\net48\WeatherProj.GeneratedMSBuildEditorConfig.editorconfig
+D:\各程式原版\WeatherProj\WeatherProj\obj\Release\net48\WeatherProj.AssemblyInfoInputs.cache
+D:\各程式原版\WeatherProj\WeatherProj\obj\Release\net48\WeatherProj.AssemblyInfo.cs
+D:\各程式原版\WeatherProj\WeatherProj\obj\Release\net48\WeatherProj.csproj.CoreCompileInputs.cache
+D:\各程式原版\WeatherProj\WeatherProj\obj\Release\net48\WeatherProj.exe
+D:\各程式原版\WeatherProj\WeatherProj\obj\Release\net48\WeatherProj.pdb
